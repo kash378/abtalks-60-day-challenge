@@ -19,7 +19,7 @@ daily coding tasks and submitting GitHub and LinkedIn proof of work.
 
 
 \## Live Demo
-
+https://abtalks-60-day-challenge-beryl.vercel.app/
 
 
 Will be added after deployment.
@@ -28,7 +28,7 @@ Will be added after deployment.
 
 \## GitHub Repository
 
-
+https://github.com/kash378/abtalks-60-day-challenge
 
 Will be added after repository creation.
 
@@ -92,7 +92,8 @@ Will be added after repository creation.
 
 \## Run Locally
 
-
+install npm
+npm run dev
 
 ```bash
 
@@ -106,7 +107,7 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-
+http://localhost:3000/
 
 \## Scope Limitations
 
